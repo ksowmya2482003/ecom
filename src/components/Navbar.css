@@ -1,0 +1,63 @@
+.amazon-nav {
+  background-color: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+}
+.logo-text {
+  color: #ff9900;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.nav-left { margin-right: 20px; }
+.nav-search {
+  flex: 1;
+  display: flex;
+  max-width: 600px;
+}
+.search-input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+.search-btn {
+  background: #febd69;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+.link-btn {
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+.cart-link a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.cart-count {
+  background: #f08804;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: 4px;
+  font-size: 0.8rem;
+}
